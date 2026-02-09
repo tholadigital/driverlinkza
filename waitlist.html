@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriverLink | The Trust-Based Fleet Marketplace</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        :root { --primary-blue: #0d6efd; --dark-navy: #0a192f; }
+        body { font-family: 'Inter', sans-serif; color: #333; }
+        .card { border: none; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-10px); }
+        .btn-primary { padding: 12px 30px; font-weight: 600; }
+        .verification-badge { color: #00ff88; font-size: 0.9rem; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">DRIVER<span class="text-primary">LINK</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-nav-item"><a class="nav-link" href="#how-it-works">How it Works</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-primary ms-lg-3" href="#signup">Join Waitlist</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <style>
+ 
+    }
+</style>
+
+<header class="hero-section text-center" 
+        style="position: relative; 
+               min-height: 75vh; 
+               display: flex; 
+               align-items: center; 
+               justify-content: center; 
+               background: linear-gradient(rgba(10, 25, 47, 0.75), rgba(10, 25, 47, 0.75)), url('hero.png') no-repeat center center; 
+               background-size: cover; 
+               color: white; 
+               width: 100%;">
+    
+    <div class="container animate__animated animate__fadeIn">
+        <h1 class="display-4 fw-bold mb-3">Matching Good Drivers with Reliable Rides</h1>
+        <p class="lead mb-5 fs-5 opacity-90">
+            We connect owners who have vehicles with drivers who need them. <br class="d-none d-md-block">
+            <strong>The middle man you can actually trust to vet both sides.</strong>
+        </p>
+        <div class="d-flex gap-3 justify-content-center">
+            <a href="#signup" class="btn btn-primary btn-lg px-5 fw-bold text-uppercase" style="letter-spacing: 1px;">SIGN UP NOW</a>
+            <a href="#how-it-works" class="btn btn-outline-light btn-lg px-4">How it works</a>
+        </div>
+    </div>
+</header>
+
+    <section id="how-it-works" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Why DriverLink?</h2>
+                <p class="text-muted">Two-way verification for total peace of mind.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm text-center">
+                        <i class="bi bi-shield-check display-4 text-primary mb-3"></i>
+                        <h4>Verified Assets</h4>
+                        <p class="text-muted">Drivers access roadworthy, insured vehicles from legitimate owners.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm text-center">
+                        <i class="bi bi-person-badge display-4 text-primary mb-3"></i>
+                        <h4>Vetted Operators</h4>
+                        <p class="text-muted">Owners get drivers with cleared criminal records and verified residences.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm text-center">
+                        <i class="bi bi-cash-stack display-4 text-primary mb-3"></i>
+                        <h4>Automated EFT</h4>
+                        <p class="text-muted">No cash hassles. Secure, automated rental payments every week.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<style>
+    :root { --primary-blue: #0d6efd; --dark-navy: #0a192f; }
+    body { font-family: 'Inter', sans-serif; color: #333; overflow-x: hidden; }
+    .hero-section { background: linear-gradient(135deg, var(--dark-navy) 0%, #172a45 100%); color: white; padding: 80px 0; }
+    
+    /* THE PHONE MOCKUP FIX */
+    #app-container {
+        max-width: 360px;
+        height: 640px;
+        margin: 0 auto;
+        border: 12px solid #1a1a1a;
+        border-radius: 40px;
+        position: relative;
+        background: #f4f7f6;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Screen Transitions */
+    .app-screen { display: none; flex-direction: column; height: 100%; width: 100%; }
+    .app-screen.active { display: flex; animation: slideIn 0.3s ease-out; }
+    @keyframes slideIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* UI Components */
+    .scroll-area { flex-grow: 1; overflow-y: auto; padding: 15px; scrollbar-width: none; }
+    .scroll-area::-webkit-scrollbar { display: none; }
+    .nav-bottom { height: 60px; background: white; border-top: 1px solid #eee; display: flex; justify-content: space-around; align-items: center; }
+    .stat-box { background: white; padding: 8px; border-radius: 10px; border: 1px solid #eee; text-align: center; font-size: 12px; }
+    .trust-meter { height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden; }
+    .trust-fill { height: 100%; background: #28a745; transition: width 1s; }
+    .pointer { cursor: pointer; }
+</style>
+
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-5 mb-lg-0 text-center text-lg-start">
+                <h2 class="fw-bold text-uppercase display-5 mb-3">The DriverLink OS</h2>
+                <p class="lead">Don't just take our word for it—<strong>test the prototype.</strong></p>
+                <ul class="list-unstyled mb-4">
+                    <li><i class="bi bi-check-circle-fill text-primary"></i> Live Vehicle Bidding</li>
+                    <li><i class="bi bi-check-circle-fill text-primary"></i> 2-Way Security Vetting</li>
+                    <li><i class="bi bi-check-circle-fill text-primary"></i> Instant EFT Integration</li>
+                </ul>
+                <div class="d-none d-lg-block">
+                    <p class="small text-muted">Interact with the phone to the right &rarr;</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <div id="app-container">
+                    <div id="screen-market" class="app-screen active">
+                        <div class="p-3 bg-dark text-white">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h6 class="mb-0 fw-bold">Marketplace</h6>
+                                <button class="btn btn-xs btn-outline-light" style="font-size: 10px;" onclick="showScreen('screen-drivers')">For Owners</button>
+                            </div>
+                            <div class="d-flex gap-2 overflow-auto pb-1" style="scrollbar-width: none;">
+                                <button class="btn btn-sm btn-primary rounded-pill px-3" onclick="renderMarket('all')">All</button>
+                                <button class="btn btn-sm btn-outline-light rounded-pill px-3" onclick="renderMarket('bike')">Bikes</button>
+                                <button class="btn btn-sm btn-outline-light rounded-pill px-3" onclick="renderMarket('car')">Cars</button>
+                            </div>
+                        </div>
+                        <div class="scroll-area" id="market-list-target"></div>
+                    </div>
+
+                    <div id="screen-vehicle-detail" class="app-screen">
+                        <div class="p-3 border-bottom d-flex align-items-center bg-white">
+                            <i class="bi bi-arrow-left me-3 fs-5 pointer" onclick="showScreen('screen-market')"></i>
+                            <h6 class="mb-0 fw-bold" id="v-title">Vehicle Detail</h6>
+                        </div>
+                        <div class="scroll-area">
+                            <div class="row g-2 mb-3 text-center">
+                                <div class="col-6"><div class="stat-box"><small class="text-muted">Status</small><div class="fw-bold text-success">Verified</div></div></div>
+                                <div class="col-6"><div class="stat-box"><small class="text-muted">Insure</small><div class="fw-bold text-success">Active</div></div></div>
+                            </div>
+                            <p id="v-desc" class="small text-muted mb-3"></p>
+                            <div class="bg-white p-3 rounded shadow-sm mb-3">
+                                <h6 class="fw-bold small">Owner Vetting</h6>
+                                <div class="small"><i class="bi bi-check2 text-success"></i> Ownership verified</div>
+                                <div class="small"><i class="bi bi-check2 text-success"></i> GPS Tracker Online</div>
+                                 <div class="small"><i class="bi bi-check2 text-success"></i> Live Dashcam</div>
+                            </div>
+                            <button class="btn btn-primary w-100 py-2 fw-bold" onclick="alert('Bid Submitted!')">PLACE A BID</button>
+                        </div>
+                    </div>
+
+                    <div id="screen-drivers" class="app-screen">
+                        <div class="p-3 bg-primary text-white d-flex justify-content-between align-items-center">
+                            <h6 class="mb-0 fw-bold">Verified Drivers</h6>
+                            <button class="btn btn-xs btn-outline-light" style="font-size: 10px;" onclick="showScreen('screen-market')">For Drivers</button>
+                        </div>
+                        <div class="scroll-area" id="driver-list-target"></div>
+                    </div>
+
+                    <div id="screen-driver-profile" class="app-screen">
+                        <div class="p-3 border-bottom d-flex align-items-center bg-white">
+                            <i class="bi bi-arrow-left me-3 fs-5 pointer" onclick="showScreen('screen-drivers')"></i>
+                            <h6 class="mb-0 fw-bold">Trust File</h6>
+                        </div>
+                        <div class="scroll-area">
+                            <div class="text-center mb-3">
+                                <div class="rounded-circle bg-dark text-white d-inline-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px; font-size: 20px;" id="d-initial"></div>
+                                <h5 class="fw-bold mb-0" id="d-name"></h5>
+                                <span class="badge bg-success" style="font-size: 10px;">Vetting Passed</span>
+                            </div>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1 small"><span class="fw-bold">Trust Score</span><span id="d-score"></span></div>
+                                <div class="trust-meter"><div class="trust-fill" id="d-fill"></div></div>
+                            </div>
+                            <div class="list-group list-group-flush small mb-3">
+                                <div class="list-group-item px-0 d-flex justify-content-between"><span>PDP & License</span><span class="text-success">Valid</span></div>
+                                <div class="list-group-item px-0 d-flex justify-content-between"><span>Criminal Check</span><span class="text-success">Clear</span></div>
+                                 <div class="list-group-item px-0 d-flex justify-content-between"><span>Residence verification</span><span class="text-success">Clear</span></div>
+                                 <div class="list-group-item px-0 d-flex justify-content-between"><span>Bank Account</span><span class="text-success">Verified</span></div>
+                            </div>
+                            <button class="btn btn-dark w-100 py-2" onclick="alert('Rental Offer Sent!')">SEND OFFER</button>
+                        </div>
+                    </div>
+
+                    <div class="nav-bottom">
+                        <i class="bi bi-house-door-fill text-primary pointer" onclick="showScreen('screen-market')"></i>
+                        <i class="bi bi-shield-check text-muted pointer" onclick="showScreen('screen-drivers')"></i>
+                        <i class="bi bi-chat-left text-muted"></i>
+                        <i class="bi bi-person text-muted"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    const mockAssets = [
+        { name: "Honda PCX 150", type: "bike", loc: "Soweto, GP", price: "R650/pw", desc: "Optimized for delivery fleets. Includes 45L top box and phone mount.", img: "pcx.png" },
+        { name: "Toyota Vitz (2024)", type: "car", loc: "Sandton, GP", price: "R2400/pw", desc: "UberGo & Bolt ready. Full insurance and 24/7 roadside assistance included.", img: "vitz.png" },
+        { name: "Hyundai Grand i10 Cargo", type: "car", loc: "Midrand, GP", price: "R1950/pw", desc: "Panel van conversion. Ideal for Takealot or Amazon Flex parcel delivery.", img: "i10.png" }
+    ];
+
+    const mockDrivers = [
+        { name: "Thabo M.", score: "98%", initial: "T", exp: "5 years" },
+        { name: "Sipho K.", score: "94%", initial: "S", exp: "2 years" },
+        { name: "Blessing W.", score: "89%", initial: "B", exp: "4 years" }
+    ];
+
+    function showScreen(screenId) {
+        document.querySelectorAll('.app-screen').forEach(s => s.classList.remove('active'));
+        document.getElementById(screenId).classList.add('active');
+        if(screenId === 'screen-market') renderMarket('all');
+        if(screenId === 'screen-drivers') renderDrivers();
+    }
+
+    function renderMarket(filter) {
+        const container = document.getElementById('market-list-target');
+        const filtered = filter === 'all' ? mockAssets : mockAssets.filter(a => a.type === filter);
+        
+        container.innerHTML = filtered.map(a => `
+            <div class="card mb-3 border-0 shadow-sm pointer" onclick="showVehicle('${a.name}', '${a.price}', '${a.desc}')">
+                <img src="${a.img}" class="card-img-top" style="height: 120px; object-fit: cover;">
+                <div class="card-body p-3">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <h6 class="fw-bold mb-0">${a.name} <i class="bi bi-patch-check-fill text-primary"></i></h6>
+                        <span class="text-primary fw-bold">${a.price}</span>
+                    </div>
+                    <small class="text-muted"><i class="bi bi-geo-alt"></i> ${a.loc}</small>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    function showVehicle(name, price, desc) {
+        document.getElementById('v-title').innerText = name;
+        document.getElementById('v-desc').innerText = desc;
+        showScreen('screen-vehicle-detail');
+    }
+
+    function renderDrivers() {
+        const container = document.getElementById('driver-list-target');
+        container.innerHTML = mockDrivers.map(d => `
+            <div class="card mb-2 border-0 shadow-sm pointer" onclick="showDriver('${d.name}', '${d.score}', '${d.initial}')">
+                <div class="card-body p-3 d-flex align-items-center">
+                    <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px;">${d.initial}</div>
+                    <div class="flex-grow-1">
+                        <h6 class="mb-0 fw-bold">${d.name}</h6>
+                        <small class="text-muted">Trust Score: ${d.score}</small>
+                    </div>
+                    <i class="bi bi-chevron-right text-muted"></i>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    function showDriver(name, score, initial) {
+        document.getElementById('d-name').innerText = name;
+        document.getElementById('d-score').innerText = score;
+        document.getElementById('d-initial').innerText = initial;
+        document.getElementById('d-fill').style.width = score;
+        showScreen('screen-driver-profile');
+    }
+
+    // Run on load
+    window.onload = () => renderMarket('all');
+</script>
+
+    <section id="signup" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 bg-white p-5 rounded shadow-lg">
+                    <h2 class="text-center mb-4 fw-bold">Join the Waitlist</h2>
+                    <form id="waitlistForm">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="userName" required placeholder="John Doe">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="userEmail" required placeholder="john@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">I am a...</label>
+                            <select class="form-select" id="userType">
+                                <option value="owner">Fleet Owner (I have vehicles)</option>
+                                <option value="driver">Professional Driver (I need a vehicle)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Secure My Spot</button>
+                    </form>
+                    <div id="responseMsg" class="mt-3 text-center d-none">
+                        <div class="alert alert-success">Lekker! You're on the list. We'll be in touch soon.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-dark text-white py-4 text-center">
+        <p>&copy; 2026 DriverLink South Africa. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('waitlistForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect Data
+            const data = {
+                name: document.getElementById('userName').value,
+                email: document.getElementById('userEmail').value,
+                type: document.getElementById('userType').value
+            };
+
+            console.log("Waitlist Signup:", data);
+
+            // UI Feedback
+            this.classList.add('d-none');
+            document.getElementById('responseMsg').classList.remove('d-none');
+            
+            // Here you would typically send the data to your backend via Fetch/Axios
+        });
+    </script>
+</body>
+</html>
